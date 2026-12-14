@@ -1,6 +1,6 @@
 {
   "name": "@local/dsh-deepseek-speech",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "DeepSeek ASR, Edge/DeepSeek TTS, and an MCP service with a Vue 3 sidebar (scoped CSS) for Telegram voice messages.",

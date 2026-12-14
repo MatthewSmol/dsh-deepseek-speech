@@ -154,7 +154,7 @@ export function registerRoutes({ ctx, config, settingsStore, history, getDeps, l
     let asrRouteConflict = null;
     const register = (path, handler, label) => {
         try {
-            const dispose = ctx.webServer.register({ kind: 'exact', path, handler });
+            const dispose = ctx.webServer.register({ kind: 'exact', path, handler, auth: 'anonymous' });
             disposers.push(dispose);
             return true;
         }
